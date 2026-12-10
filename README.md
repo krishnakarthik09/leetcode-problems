@@ -158,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/krishnakarthik09/leetcode-problems/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/krishnakarthik09/leetcode-problems/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/krishnakarthik09/leetcode-problems/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/krishnakarthik09/leetcode-problems/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/krishnakarthik09/leetcode-problems/tree/master/0085-maximal-rectangle) |
 | [0118-pascals-triangle](https://github.com/krishnakarthik09/leetcode-problems/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/krishnakarthik09/leetcode-problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -180,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/krishnakarthik09/leetcode-problems/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/krishnakarthik09/leetcode-problems/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/krishnakarthik09/leetcode-problems/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/krishnakarthik09/leetcode-problems/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/krishnakarthik09/leetcode-problems/tree/master/0168-excel-sheet-column-title) |
 | [0172-factorial-trailing-zeroes](https://github.com/krishnakarthik09/leetcode-problems/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/krishnakarthik09/leetcode-problems/tree/master/0189-rotate-array) |
@@ -714,4 +716,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/krishnakarthik09/leetcode-problems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/krishnakarthik09/leetcode-problems/tree/master/0543-diameter-of-binary-tree) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/krishnakarthik09/leetcode-problems/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
