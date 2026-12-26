@@ -1,26 +1,35 @@
 class Solution:
-    def solve(self,r,c1,c2,grid,dp):
-        if c1<0 or c2<0 or c1>=len(grid[0]) or c2>=len(grid[0]):
-            return float("-inf")
-        if r==len(grid)-1:
-            if c1==c2:
-                return grid[r][c1]
-            else:
-                return grid[r][c1]+grid[r][c2]
-        if dp[r][c1][c2]!=-1:
-            return dp[r][c1][c2]
-        maxi=0
-        for i in range(-1,2):
-            for j in range(-1,2):
-                if c1==c2:
-                    maxi=max(maxi,grid[r][c1]+self.solve(r+1,c1+i,c2+j,grid,dp))
-                else:
-                    maxi=max(maxi,grid[r][c1]+grid[r][c2]+self.solve(r+1,c1+i,c2+j,grid,dp))
-        dp[r][c1][c2]=maxi
-        return maxi
+    
     def cherryPickup(self, grid: list[list[int]]) -> int:
         m=len(grid)
         n=len(grid[0])
-        dp=[[[-1]*n for _ in range(n)] for _ in range(m)]
-        return self.solve(0,0,n-1,grid,dp)
+        dp=[[0]*n for _ in range(n)]
+        for i in range(n):
+            for j in range(n):
+                if i==j:
+                    dp[i][j]=grid[m-1][i]
+                else:
+                    dp[i][j]=grid[m-1][i]+grid[m-1][j]
+        
+        for r in range(m-2,-1,-1):
+            curr=[[0]*n for _ in range(n)]
+            for c1 in range(n):
+                for c2 in range(n):
+                    maxi=0
+                    for i in range(-1,2):
+                        for j in range(-1,2):
+                            value=0
+                            if c1==c2:
+                                value=grid[r][c1]
+                            else:
+                                value=grid[r][c1]+grid[r][c2]
+                            if c1+i>=0 and c2+j>=0 and c1+i<n and c2+j<n:
+                                value+=dp[c1+i][c2+j]
+                            else:
+                                value+=float("-inf")
+                            maxi=max(maxi,value)
+                    curr[c1][c2]=maxi
+            dp=curr
+        return dp[0][n-1]
+
         
